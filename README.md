@@ -415,18 +415,7 @@ This repository is prepared as a clean research artifact. It excludes ROS 2 buil
 
 ---
 
-## Citation
 
-If you use this repository, please cite the related research work once published.
 
-```text
-S. Diabat, Adaptive State Estimation for LQG Systems using Hybrid Kalman-LSTM Filtering under Time-Varying Noise.
-```
-
----
-
-## Author
-
-Suleiman Diabat
 
 </div>
