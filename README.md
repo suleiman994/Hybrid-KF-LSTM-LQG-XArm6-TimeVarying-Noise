@@ -7,6 +7,43 @@ This repository contains the implementation, ROS 2 nodes, trained LSTM model, sa
 The project proposes a hybrid Kalman Filter and LSTM estimator. The LSTM predicts adaptive process and measurement noise covariances, denoted as `Q_hat` and `R_hat`, which are injected into the Kalman Filter recursion. The resulting adaptive estimator is integrated into an LQG closed-loop control pipeline.
 
 ---
+---
+
+## 📄 Published Research Paper
+
+This repository accompanies our peer-reviewed research article published in the **Bulletin of the Polish Academy of Sciences: Technical Sciences**.
+
+**Title:** Adaptive State Estimation for LQG Systems using Hybrid Kalman–LSTM Filtering under Time-Varying Noise
+
+**Authors:** Suleiman Diabat, Leszek Ambroziak, Ewa Pawluszewicz
+
+**Journal:** Bulletin of the Polish Academy of Sciences: Technical Sciences
+
+**Year:** 2026
+
+**Publication Status:** Early Access
+
+**DOI:** https://doi.org/10.24425/bpasts.2026.3067
+
+### 📝 How to Cite
+
+If you use this repository, its implementation, or its experimental results in your research, please cite our published paper:
+
+```bibtex
+@article{Diabat2026KalmanLSTM,
+  author  = {Suleiman Diabat and Leszek Ambroziak and Ewa Pawluszewicz},
+  title   = {Adaptive State Estimation for LQG Systems using Hybrid Kalman--LSTM Filtering under Time-Varying Noise},
+  journal = {Bulletin of the Polish Academy of Sciences: Technical Sciences},
+  year    = {2026},
+  doi     = {10.24425/bpasts.2026.3067},
+  url     = {https://doi.org/10.24425/bpasts.2026.3067},
+  note    = {Early Access}
+}
+```
+
+GitHub also provides a **Cite this repository** option through the `CITATION.cff` file.
+
+---
 
 ## Visual Demo
 
