@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+
+message: "If you use this repository in your research, please cite our published paper."
+
+title: "Hybrid KF-LSTM-LQG for XArm6 under Time-Varying Noise"
+
+authors:
+  - family-names: "Diabat"
+    given-names: "Suleiman"
+
+preferred-citation:
+  type: article
+
+  authors:
+    - family-names: "Diabat"
+      given-names: "Suleiman"
+    - family-names: "Ambroziak"
+      given-names: "Leszek"
+    - family-names: "Pawluszewicz"
+      given-names: "Ewa"
+
+  title: "Adaptive State Estimation for LQG Systems using Hybrid Kalman-LSTM Filtering under Time-Varying Noise"
+
+  journal: "Bulletin of the Polish Academy of Sciences: Technical Sciences"
+
+  year: 2026
+
+  doi: "10.24425/bpasts.2026.3067"
